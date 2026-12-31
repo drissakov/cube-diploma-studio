@@ -15,5 +15,6 @@
   {"id": "sq1", "name": "Square-1", "label": "Скваер-1"},
   {"id": "444bf", "name": "4x4x4 Blindfolded", "label": "4×4×4 вслепую"},
   {"id": "555bf", "name": "5x5x5 Blindfolded", "label": "5×5×5 вслепую"},
-  {"id": "333mbf", "name": "3x3x3 Multi-Blind", "label": "Мультиблайнд 3×3×3"}
+  {"id": "333mbf", "name": "3x3x3 Multi-Blind", "label": "Мультиблайнд 3×3×3"},
+  {"id": "fto", "name": "Face Turning Octahedron", "label": "FTO"}
 ]
